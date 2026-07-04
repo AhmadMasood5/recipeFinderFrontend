@@ -1,6 +1,8 @@
 import axios from 'axios';
 
-const API_URL = `${import.meta.env.VITE_BACKEND_API_URL || 'http://localhost:3000'}/api/favorites`;
+const normalizeBaseUrl = (value) => (value ? value.replace(/\/$/, '') : '');
+const backendBaseUrl = normalizeBaseUrl(import.meta.env.VITE_BACKEND_API_URL || 'https://recipefinderbackend-cmb6.onrender.com');
+const API_URL = `${backendBaseUrl}/api/favorites`;
 
 const getAuthConfig = () => {
   const token = localStorage.getItem('token');

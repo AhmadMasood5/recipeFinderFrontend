@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { getFavorites, removeFavorites } from '../services/favoriteServices';
 import { getRecipeById } from '../services/recipeService';
-import RecipeCard from '../components/RecipeCard';
+import RecipeCard from '../components/recipeCard';
 import LoadingSpinner from '../components/LoadingSpinner';
 import ErrorComponent from '../components/ErrorComponent';
 import { Container, Grid, Typography, Button, Box, Paper } from '@mui/material';

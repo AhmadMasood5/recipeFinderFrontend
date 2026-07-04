@@ -1,5 +1,7 @@
 import axios from 'axios'
-const API_URL = import.meta.env.VITE_RECIPE_API_URL;
+
+const normalizeBaseUrl = (value) => (value ? value.replace(/\/$/, '') : '');
+const API_URL = normalizeBaseUrl(import.meta.env.VITE_RECIPE_API_URL || 'https://www.themealdb.com/api/json/v1/1');
 const recipeApi = axios.create({
     baseURL: API_URL,
 })

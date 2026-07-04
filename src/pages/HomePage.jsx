@@ -2,8 +2,8 @@
 
 import React, { useState, useEffect } from 'react';
 import { searchRecipes } from '../services/recipeService';
-import SearchBar from '../components/SearchBar';
-import RecipeCard from '../components/RecipeCard';
+import SearchBar from '../components/searchBar';
+import RecipeCard from '../components/recipeCard';
 import LoadingSpinner from '../components/LoadingSpinner';
 // No longer need HomePage.css for the grid
 // import './HomePage.css'; 

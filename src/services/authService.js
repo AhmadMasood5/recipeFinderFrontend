@@ -1,6 +1,8 @@
 import axios from 'axios';
 
-const BACKEND_URL = `${import.meta.env.VITE_BACKEND_API_URL || 'http://localhost:3000'}/api/users`;
+const normalizeBaseUrl = (value) => (value ? value.replace(/\/$/, '') : '');
+const backendBaseUrl = normalizeBaseUrl(import.meta.env.VITE_BACKEND_API_URL || 'https://recipefinderbackend-cmb6.onrender.com');
+const BACKEND_URL = `${backendBaseUrl}/api/users`;
 
 export const register = async (userData) => {
   try {
